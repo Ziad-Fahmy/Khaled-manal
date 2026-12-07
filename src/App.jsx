@@ -81,9 +81,9 @@ export default function App() {
           <Navbar />
           <Hero />
           <Countdown />
-          {/* <Story /> */}
+          <Story />
           <Details />
-          {/* <Gallery /> */}
+          <Gallery />
           <FAQ />
           {/* <RSVP /> */}
           <Footer />

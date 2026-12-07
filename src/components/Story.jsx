@@ -13,15 +13,15 @@ export default function Story() {
             <div className={styles.timelineDot} />
             <div className={styles.timelineContent}>
               <h3>First Meeting</h3>
-              <p className={styles.date}>September 15th</p>
-              <p>Our story started on the 15th of September. We weren't searching for love, but love found us in the most unexpected ways.</p>
+              <p className={styles.date}>September 20th, 2024</p>
+              <p>Our story started on the 20th of September. We weren't searching for love, but love found us in the most unexpected ways.</p>
             </div>
           </div>
           <div className={`${styles.timelineItem} ${styles.right} reveal fade-right`}>
             <div className={styles.timelineDot} />
             <div className={styles.timelineContent}>
               <h3>Katb El-Ketab</h3>
-              <p className={styles.date}>July 2, 2026</p>
+              <p className={styles.date}>October 29th, 2026</p>
               <p>Surrounded by our families and loved ones, we embark on our beginning following the words of Allah.</p>
               <p className={styles.quranVerse}>
                 بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ<br />

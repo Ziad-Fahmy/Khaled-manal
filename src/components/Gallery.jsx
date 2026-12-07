@@ -2,11 +2,8 @@ import { useState, useEffect, useRef, useCallback } from 'react'
 import styles from './Gallery.module.css'
 
 const SLIDES = [
-  { src: '/photo1.jpg', title: 'Our Moments',  sub: 'A memory to cherish' },
-  { src: '/photo2.jpg', title: 'Together',     sub: 'Every step, side by side' },
-  { src: '/photo3.jpg', title: 'The Details',  sub: 'Crafted with love' },
-  { src: '/photo4.jpg', title: 'In Bloom',     sub: "Nature's finest touch" },
-  { src: '/photo5.jpg', title: 'Forever',      sub: 'A love story begins' },
+  { src: '/photo1.jpeg', title: 'Our Moments', sub: 'A memory to cherish' },
+  { src: '/photo2.jpeg', title: 'Together', sub: 'Every step, side by side' },
 ]
 
 export default function Gallery() {
